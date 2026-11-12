@@ -256,5 +256,5 @@
 }
 
 @if ((permissionsService.crud | async)?.booking.create && !!showFabButton()) {
-    <natural-fixed-button icon="add" [routerLink]="['/admin/booking/new']" />
+    <natural-fixed-button icon="add" [navigate]="['/admin/booking/new']" />
 }

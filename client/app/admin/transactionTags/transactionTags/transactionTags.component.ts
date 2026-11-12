@@ -12,7 +12,7 @@ import {
 import {TransactionTagService} from '../services/transactionTag.service';
 import {TransactionLineService} from '../../transactions/services/transactionLine.service';
 import {PermissionsService} from '../../../shared/services/permissions.service';
-import {RouterLink} from '@angular/router';
+
 import {MatPaginator} from '@angular/material/paginator';
 import {MatProgressSpinner} from '@angular/material/progress-spinner';
 import {MatTooltip} from '@angular/material/tooltip';
@@ -53,7 +53,6 @@ import {AsyncPipe} from '@angular/common';
         MatProgressSpinner,
         MatPaginator,
         NaturalFixedButtonComponent,
-        RouterLink,
         AsyncPipe,
     ],
     templateUrl: './transactionTags.component.html',

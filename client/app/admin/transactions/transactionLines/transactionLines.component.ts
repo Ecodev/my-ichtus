@@ -22,7 +22,7 @@ import {
 import {PermissionsService} from '../../../shared/services/permissions.service';
 import {union} from 'es-toolkit';
 import {MatCheckbox, type MatCheckboxChange} from '@angular/material/checkbox';
-import {RouterLink} from '@angular/router';
+
 import {MatPaginator} from '@angular/material/paginator';
 import {MatProgressSpinner} from '@angular/material/progress-spinner';
 import {TransactionAmountComponent} from '../../../shared/components/transaction-amount/transaction-amount.component';
@@ -75,7 +75,6 @@ import {
         MatProgressSpinner,
         MatPaginator,
         NaturalFixedButtonComponent,
-        RouterLink,
         DatePipe,
         AsyncPipe,
     ],

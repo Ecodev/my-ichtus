@@ -3,7 +3,7 @@ import {SafetyBookingService} from './safety-booking.service';
 import {bookings} from '../shared/natural-search/natural-search-facets';
 import {PermissionsService} from '../shared/services/permissions.service';
 import {AbstractBookings} from '../admin/bookings/bookings/abstract-bookings';
-import {RouterLink} from '@angular/router';
+
 import {MatPaginator} from '@angular/material/paginator';
 import {MatProgressSpinner} from '@angular/material/progress-spinner';
 import {FlagComponent} from '../shared/components/flag/flag.component';
@@ -76,7 +76,6 @@ import {AsyncPipe, DatePipe} from '@angular/common';
         MatProgressSpinner,
         MatPaginator,
         NaturalFixedButtonComponent,
-        RouterLink,
         NaturalEnumPipe,
         NaturalEllipsisPipe,
     ],

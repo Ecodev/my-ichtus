@@ -3,7 +3,7 @@ import {BookingService} from '../services/booking.service';
 import {bookings, bookingsAdvanced} from '../../../shared/natural-search/natural-search-facets';
 import {PermissionsService} from '../../../shared/services/permissions.service';
 import {AbstractBookings} from './abstract-bookings';
-import {RouterLink} from '@angular/router';
+
 import {MatPaginator} from '@angular/material/paginator';
 import {MatProgressSpinner} from '@angular/material/progress-spinner';
 import {FlagComponent} from '../../../shared/components/flag/flag.component';
@@ -78,7 +78,6 @@ import {AsyncPipe, DatePipe} from '@angular/common';
         NaturalIconDirective,
         NaturalSearchComponent,
         NaturalTableButtonComponent,
-        RouterLink,
     ],
     templateUrl: './bookings.component.html',
     styleUrl: './bookings.component.scss',

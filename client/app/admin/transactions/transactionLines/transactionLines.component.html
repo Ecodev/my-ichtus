@@ -259,5 +259,5 @@
 }
 
 @if (!hideFab() && (permissionsService.crud | async)?.transaction.create) {
-    <natural-fixed-button icon="add" [routerLink]="['/admin/transaction/new']" />
+    <natural-fixed-button icon="add" [navigate]="['/admin/transaction/new']" />
 }

@@ -66,5 +66,5 @@
 }
 
 @if ((permissionsService.crud | async)?.bookableTag.create) {
-    <natural-fixed-button icon="add" [routerLink]="['/admin/bookable-tag/new']" />
+    <natural-fixed-button icon="add" [navigate]="['/admin/bookable-tag/new']" />
 }

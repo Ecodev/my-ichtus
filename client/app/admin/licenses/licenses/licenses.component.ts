@@ -10,7 +10,7 @@ import {
 } from '@ecodev/natural';
 import {LicenseService} from '../services/license.service';
 import {PermissionsService} from '../../../shared/services/permissions.service';
-import {RouterLink} from '@angular/router';
+
 import {MatPaginator} from '@angular/material/paginator';
 import {MatProgressSpinner} from '@angular/material/progress-spinner';
 import {MatTooltip} from '@angular/material/tooltip';
@@ -50,7 +50,6 @@ import {AsyncPipe} from '@angular/common';
         MatProgressSpinner,
         MatPaginator,
         NaturalFixedButtonComponent,
-        RouterLink,
         AsyncPipe,
     ],
     templateUrl: './licenses.component.html',

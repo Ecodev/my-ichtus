@@ -148,5 +148,5 @@
 }
 
 @if ((permissionsService.crud | async)?.expenseClaim.create) {
-    <natural-fixed-button icon="add" [routerLink]="['/admin/expense-claim/new']" />
+    <natural-fixed-button icon="add" [navigate]="['/admin/expense-claim/new']" />
 }

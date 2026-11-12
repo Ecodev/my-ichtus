@@ -19,7 +19,7 @@ import {
 import {AsyncPipe, DatePipe} from '@angular/common';
 import {CopyContactDataButtonService} from '../../../shared/components/copy-contact-data/copy-contact-data-button.service';
 import {type BookingsWithOwnerContactQueryVariables} from '../../../shared/generated-types';
-import {RouterLink} from '@angular/router';
+
 import {MatPaginator} from '@angular/material/paginator';
 import {MatProgressSpinner} from '@angular/material/progress-spinner';
 import {FlagComponent} from '../../../shared/components/flag/flag.component';
@@ -81,7 +81,6 @@ import {
         NaturalIconDirective,
         NaturalSearchComponent,
         NaturalTableButtonComponent,
-        RouterLink,
     ],
     templateUrl: './bookings.component.html',
     styleUrl: './bookings.component.scss',

@@ -66,5 +66,5 @@
 }
 
 @if ((permissionsService.crud | async)?.userTag.create) {
-    <natural-fixed-button icon="add" [routerLink]="['/admin/user-tag/new']" />
+    <natural-fixed-button icon="add" [navigate]="['/admin/user-tag/new']" />
 }

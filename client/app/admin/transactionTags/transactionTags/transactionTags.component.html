@@ -76,5 +76,5 @@
 }
 
 @if ((permissionsService.crud | async)?.transactionTag.create) {
-    <natural-fixed-button icon="add" [routerLink]="['/admin/transaction-tag/new']" />
+    <natural-fixed-button icon="add" [navigate]="['/admin/transaction-tag/new']" />
 }

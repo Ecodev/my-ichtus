@@ -53,5 +53,5 @@
 }
 
 @if ((permissionsService.crud | async)?.license.create) {
-    <natural-fixed-button icon="add" [routerLink]="['/admin/license/new']" />
+    <natural-fixed-button icon="add" [navigate]="['/admin/license/new']" />
 }

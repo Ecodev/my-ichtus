@@ -15,7 +15,7 @@ import {AsyncPipe, DatePipe} from '@angular/common';
 import {expenseClaims} from '../../../shared/natural-search/natural-search-facets';
 import {ExpenseClaimService} from '../services/expenseClaim.service';
 import {PermissionsService} from '../../../shared/services/permissions.service';
-import {RouterLink} from '@angular/router';
+
 import {MatPaginator} from '@angular/material/paginator';
 import {MatProgressSpinner} from '@angular/material/progress-spinner';
 import {MatIcon} from '@angular/material/icon';
@@ -64,7 +64,6 @@ import {
         MatProgressSpinner,
         MatPaginator,
         NaturalFixedButtonComponent,
-        RouterLink,
         NaturalEnumPipe,
     ],
     templateUrl: './expenseClaims.component.html',

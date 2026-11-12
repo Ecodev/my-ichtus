@@ -24,7 +24,7 @@ import {PermissionsService} from '../../../shared/services/permissions.service';
 import {UserService} from '../services/user.service';
 import {MatDialog, type MatDialogConfig} from '@angular/material/dialog';
 import {ProvisionComponent} from '../../../profile/components/provision/provision.component';
-import {RouterLink} from '@angular/router';
+
 import {finalize} from 'rxjs/operators';
 import {CopyContactDataButtonService} from '../../../shared/components/copy-contact-data/copy-contact-data-button.service';
 import {MatPaginator} from '@angular/material/paginator';
@@ -72,7 +72,6 @@ import {
         MatProgressSpinner,
         MatPaginator,
         NaturalFixedButtonComponent,
-        RouterLink,
         NaturalEnumPipe,
     ],
     templateUrl: './users.component.html',

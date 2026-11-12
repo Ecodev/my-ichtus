@@ -246,7 +246,7 @@
             </div>
         </div>
         @if ((permissionsService.crud | async)?.account.create) {
-            <natural-fixed-button icon="add" [routerLink]="addLink()" />
+            <natural-fixed-button icon="add" [navigate]="addLink()" />
         }
     </div>
 }
